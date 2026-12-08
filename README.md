@@ -126,4 +126,5 @@ closed hand while dragging). Cursor size: `cursor.scale` in `video.config.json`.
 
 Works for any site Chromium can open (React, Vue, Svelte, plain HTML). Does not record native apps.
 #   r e c o r d i n g  
+ #   r e c o r d i n g  
  
