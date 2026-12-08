@@ -1,0 +1,50 @@
+{
+  "route": "/preview/genie-effect",
+  "theme": "light",
+  "start": [
+    0.9,
+    0.09
+  ],
+  "end": [
+    0.9,
+    0.09
+  ],
+  "endDur": 1.2,
+  "tail": 0.5,
+  "steps": [
+    {
+      "wait": 0.8
+    },
+    {
+      "click": "div.size-16:nth-child(1)",
+      "dur": 1.2,
+      "after": 1.1
+    },
+    {
+      "click": "button[aria-label='Close / Minimize']",
+      "dur": 1.0,
+      "after": 1.0
+    },
+    {
+      "click": "div.size-16:nth-child(3)",
+      "dur": 1.0,
+      "after": 1.1
+    },
+    {
+      "click": "button[aria-label='Close / Minimize']",
+      "dur": 1.0,
+      "after": 1.0
+    },
+    {
+      "click": "div.size-16:nth-child(5)",
+      "dur": 1.0,
+      "after": 1.1
+    },
+    {
+      "click": "button[aria-label='Close / Minimize']",
+      "dur": 1.0,
+      "after": 1.0
+    }
+  ],
+  "quality": "high"
+}

@@ -1,0 +1,153 @@
+{
+  "route": "/preview/agent-island?video=1",
+  "theme": "dark",
+  "view": [
+    560,
+    560
+  ],
+  "hover": true,
+  "curve": {
+    "fraction": 0.12,
+    "max": 40,
+    "alternate": true
+  },
+  "start": [
+    0.74,
+    1.06
+  ],
+  "end": [
+    0.7,
+    1.06
+  ],
+  "endDur": 0.6,
+  "tail": 0.4,
+  "init": "(() => {\n  // Follow camera: keeps the island vertically centred as it grows from pill to card, so the opening pill sits\n  // mid-frame instead of near the top of the square.\n  const startCam = () => {\n    const st = document.createElement('style');\n    st.textContent = '.pt-\\\\[14vh\\\\]{padding-top:0!important;will-change:transform}';\n    document.head.append(st);\n    // No smoothing: the island's own springs already ease every size change, and a lagging camera\n    // made the card drift after everything else had settled. Fractional height, not offsetHeight,\n    // or the card steps a whole pixel at a time.\n    const step = () => {\n      const w = document.querySelector('.pt-\\\\[14vh\\\\]');\n      const shell = w && w.querySelector('.overflow-hidden.absolute.top-0');\n      if (shell) w.style.transform = `translateY(${(innerHeight - shell.getBoundingClientRect().height) / 2}px)`;\n      requestAnimationFrame(step);\n    };\n    requestAnimationFrame(step);\n  };\n  const f0 = window.__freeze;\n  window.__freeze = () => { f0(); startCam(); };\n  // Every timeout and interval runs on the video clock. Ones made before recording starts are rebased to the\n  // first frame, so the scripted session (which starts on mount) lines up with the steps below.\n  const timers = new Map(); let id = 1e6, on = false;\n  const freeze = window.__freeze;\n  window.__freeze = () => { freeze(); on = true; const now = performance.now(); for (const x of timers.values()) x.at = now + x.ms; };\n  const add = (cb, ms, a, every) => { const k = id++; const d = Math.max(0, ms || 0); timers.set(k, { cb, a, ms: d, at: on ? performance.now() + d : Infinity, every: every ? Math.max(1, d) : 0 }); return k; };\n  const st = window.setTimeout.bind(window), si = window.setInterval.bind(window), ct = window.clearTimeout.bind(window), ci = window.clearInterval.bind(window);\n  window.setTimeout = (cb, ms, ...a) => (typeof cb === 'function' ? add(cb, ms, a, false) : st(cb, ms, ...a));\n  window.setInterval = (cb, ms, ...a) => (typeof cb === 'function' ? add(cb, ms, a, true) : si(cb, ms, ...a));\n  window.clearTimeout = (k) => (timers.has(k) ? timers.delete(k) : ct(k));\n  window.clearInterval = (k) => (timers.has(k) ? timers.delete(k) : ci(k));\n  const loop = () => { if (on) { const now = performance.now(); for (const [k, x] of [...timers]) { if (!timers.has(k)) continue; while (x.at <= now && timers.has(k)) { if (x.every) { x.at += x.every; x.cb(...x.a); } else { timers.delete(k); x.cb(...x.a); break; } } } } requestAnimationFrame(loop); };\n  requestAnimationFrame(loop);\n  // Wall clock follows the video clock, so the timers and the graph's time axis match the footage.\n  const e0 = Date.now() - performance.now();\n  Date.now = () => Math.round(e0 + performance.now());\n  // Same token burn on every render.\n  let seed = 7; Math.random = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;\n})();",
+  "steps": [
+    {
+      "wait": 0.6
+    },
+    {
+      "hover": "button[aria-expanded]",
+      "at": [
+        0.8,
+        0.5
+      ],
+      "dur": 0.55,
+      "hold": 0.2
+    },
+    {
+      "click": "button[aria-expanded]",
+      "at": [
+        0.8,
+        0.5
+      ],
+      "dur": 0.2,
+      "pre": 0,
+      "after": 0.55
+    },
+    {
+      "hover": "text:Explorer",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "dur": 0.55,
+      "hold": 0.4
+    },
+    {
+      "click": "text:Builder",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "dur": 0.55,
+      "pre": 0,
+      "after": 1.15
+    },
+    {
+      "hover": "text:Deny",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "dur": 0.55,
+      "hold": 0.4
+    },
+    {
+      "click": "text:Approve",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "dur": 0.4,
+      "pre": 0,
+      "after": 0.55
+    },
+    {
+      "click": "text:Graph",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.55
+    },
+    {
+      "hover": "text:Builder",
+      "at": [
+        3.2,
+        0.5
+      ],
+      "dur": 0.55,
+      "hold": 0.55
+    },
+    {
+      "hover": "text:Checker",
+      "at": [
+        3.6,
+        0.5
+      ],
+      "dur": 0.4,
+      "hold": 0.65
+    },
+    {
+      "click": "text:Usage",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.55
+    },
+    {
+      "hover": ".h-14 > span:nth-child(21)",
+      "at": [
+        0.5,
+        0.6
+      ],
+      "dur": 0.55,
+      "hold": 0.4
+    },
+    {
+      "hover": "text:Builder",
+      "at": [
+        2.6,
+        0.5
+      ],
+      "dur": 0.4,
+      "hold": 0.4
+    },
+    {
+      "click": "button[aria-expanded]",
+      "at": [
+        0.3,
+        0.5
+      ],
+      "dur": 0.55,
+      "pre": 0,
+      "after": 1.8
+    }
+  ]
+}

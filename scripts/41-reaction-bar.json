@@ -1,0 +1,109 @@
+{
+  "route": "/preview/reaction-bar",
+  "theme": "light",
+  "view": [
+    380,
+    380
+  ],
+  "hover": true,
+  "curve": {
+    "fraction": 0.14,
+    "max": 40,
+    "alternate": true
+  },
+  "start": [
+    0.82,
+    0.86
+  ],
+  "end": [
+    0.78,
+    0.82
+  ],
+  "endDur": 0.45,
+  "tail": 0.5,
+  "steps": [
+    {
+      "wait": 0.28
+    },
+    {
+      "hover": "button[aria-label^=\"👍\"]",
+      "dur": 0.51,
+      "hold": 0.75
+    },
+    {
+      "hover": "button[aria-label^=\"🎉\"]",
+      "dur": 0.29,
+      "hold": 0.41
+    },
+    {
+      "hover": "button[aria-label^=\"👀\"]",
+      "dur": 0.29,
+      "hold": 0.37
+    },
+    {
+      "click": "button[aria-label^=\"👀\"]",
+      "dur": 0.1,
+      "after": 0.69
+    },
+    {
+      "move": "button[aria-label^=\"👀\"]",
+      "at": [
+        0.6,
+        3.2
+      ],
+      "dur": 0.37
+    },
+    {
+      "wait": 0.28
+    },
+    {
+      "click": "[aria-label=\"Add reaction\"]",
+      "dur": 0.41,
+      "after": 0.29
+    },
+    {
+      "hover": "[aria-label=\"React with 👍\"]",
+      "dur": 0.28,
+      "hold": 0.08,
+      "straight": true
+    },
+    {
+      "hover": "[aria-label=\"React with 🔥\"]",
+      "dur": 0.96,
+      "hold": 0.16,
+      "straight": true
+    },
+    {
+      "click": "[aria-label=\"React with 🔥\"]",
+      "dur": 0.04,
+      "after": 1.02
+    },
+    {
+      "click": "button[aria-label^=\"👀\"]",
+      "dur": 0.41,
+      "after": 0.73
+    },
+    {
+      "click": "[aria-label=\"Add reaction\"]",
+      "dur": 0.41,
+      "after": 0.29
+    },
+    {
+      "hover": "[aria-label=\"React with 👍\"]",
+      "dur": 0.28,
+      "hold": 0.08,
+      "straight": true
+    },
+    {
+      "hover": "[aria-label=\"React with 😂\"]",
+      "dur": 0.55,
+      "hold": 0.16,
+      "straight": true
+    },
+    {
+      "click": "[aria-label=\"React with 😂\"]",
+      "dur": 0.04,
+      "after": 1.02
+    }
+  ]
+}

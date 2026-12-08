@@ -1,0 +1,168 @@
+{
+  "route": "/preview/kanban-board",
+  "theme": "dark",
+  "view": [
+    660,
+    660
+  ],
+  "hover": true,
+  "curve": {
+    "fraction": 0.14,
+    "max": 40,
+    "alternate": true
+  },
+  "start": [
+    0.62,
+    1.06
+  ],
+  "end": [
+    0.66,
+    1.08
+  ],
+  "endDur": 0.9,
+  "tail": 0.4,
+  "steps": [
+    {
+      "wait": 0.2
+    },
+    {
+      "drag": {
+        "from": "text:Toast stacks overlap on mobile",
+        "via": [
+          {
+            "to": "section[aria-label^=Review]",
+            "at": [
+              0.5,
+              0.3
+            ],
+            "dur": 0.6,
+            "hold": 0.25
+          },
+          {
+            "to": "section[aria-label^=Done]",
+            "at": [
+              0.5,
+              0.5
+            ],
+            "dur": 0.5,
+            "hold": 0.3
+          },
+          {
+            "to": "section[aria-label^=Backlog]",
+            "at": [
+              0.5,
+              0.45
+            ],
+            "dur": 0.85,
+            "hold": 0.3
+          },
+          {
+            "to": "section[aria-label^=Review]",
+            "at": [
+              0.5,
+              0.6
+            ],
+            "dur": 0.7,
+            "hold": 0.2
+          }
+        ],
+        "to": "section[aria-label^=Review]",
+        "toAt": [
+          0.5,
+          0.3
+        ]
+      },
+      "dur": 0.55,
+      "dragDur": 0.45,
+      "after": 0.6
+    },
+    {
+      "click": "text:Empty state for search results",
+      "modifiers": "shift",
+      "dur": 0.6,
+      "pre": 0,
+      "after": 0.2
+    },
+    {
+      "click": "text:Export board as CSV",
+      "modifiers": "shift",
+      "dur": 0.45,
+      "pre": 0,
+      "after": 0.2
+    },
+    {
+      "click": "text:Reduce bundle size of charts",
+      "modifiers": "shift",
+      "dur": 0.6,
+      "pre": 0,
+      "after": 0.3
+    },
+    {
+      "drag": {
+        "from": "text:Reduce bundle size of charts",
+        "via": [
+          {
+            "to": "section[aria-label^=Done]",
+            "at": [
+              0.5,
+              0.5
+            ],
+            "dur": 0.55,
+            "hold": 0.15
+          }
+        ],
+        "to": "section[aria-label^='In progress']",
+        "toAt": [
+          0.5,
+          0.62
+        ]
+      },
+      "dur": 0.5,
+      "dragDur": 0.9,
+      "after": 0.8
+    },
+    {
+      "hover": "text:Drag cards between columns",
+      "dur": 0.6,
+      "hold": 0.3
+    },
+    {
+      "hover": "button[aria-label='Collapse Review']",
+      "dur": 0.5,
+      "hold": 0.3
+    },
+    {
+      "click": "button[aria-label='Collapse Backlog']",
+      "dur": 0.6,
+      "pre": 0,
+      "after": 0.8
+    },
+    {
+      "click": "button[aria-label='Collapse Done']",
+      "dur": 0.65,
+      "pre": 0,
+      "after": 0.8
+    },
+    {
+      "click": "button[aria-label='Expand Done']",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "dur": 0.6,
+      "pre": 0,
+      "after": 0.7
+    },
+    {
+      "click": "button[aria-label='Expand Backlog']",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "dur": 0.6,
+      "pre": 0,
+      "after": 1.2
+    }
+  ],
+  "init": "document.addEventListener('DOMContentLoaded', () => { const st = document.createElement('style'); st.textContent = '.h-screen.justify-center { padding-top: 10px; } .h-screen.justify-center > div { max-width: 1124px !important; } :focus-visible { box-shadow: none !important; --tw-ring-shadow: 0 0 #0000 !important; }'; document.head.append(st); });"
+}

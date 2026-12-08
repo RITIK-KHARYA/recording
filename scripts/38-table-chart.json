@@ -1,0 +1,27 @@
+{
+  "route": "/preview/table-chart",
+  "theme": "dark",
+  "view": [620, 620],
+  "hover": true,
+  "curve": { "fraction": 0.18, "max": 60, "alternate": true },
+  "start": [0.62, 0.9],
+  "end": [0.62, 0.92],
+  "endDur": 0.8,
+  "tail": 0.5,
+  "steps": [
+    { "wait": 0.5 },
+    { "click": "text:Chart", "dur": 0.85, "after": 1.4 },
+    { "click": "text:Table", "dur": 0.6, "after": 1.2 },
+    { "move": "[role=group]", "at": [0.88, 0.33], "dur": 0.5 },
+    { "wait": 0.3 },
+    { "move": "[role=group]", "at": [0.88, 0.78], "dur": 0.4 },
+    { "wait": 0.3 },
+    { "click": "text:Chart", "dur": 0.7, "after": 1.4 },
+    { "move": "[role=group]", "at": [0.31, 0.62], "dur": 0.5 },
+    { "wait": 0.3 },
+    { "move": "[role=group]", "at": [0.92, 0.62], "dur": 0.45 },
+    { "wait": 0.3 },
+    { "click": "text:Table", "dur": 0.7, "after": 1.2 },
+    { "click": "text:Chart", "dur": 0.6, "after": 1.4 }
+  ]
+}

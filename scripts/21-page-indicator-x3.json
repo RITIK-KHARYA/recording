@@ -1,0 +1,19 @@
+{
+  "route": "/preview/page-indicator",
+  "theme": "light",
+  "view": [440, 440],
+  "curve": { "fraction": 0.3, "max": 90, "alternate": true },
+  "start": [0.12, 0.86],
+  "tail": 1,
+  "steps": [
+    { "wait": 0.5 },
+    { "click": "[data-page=\"8\"]", "dur": 0.8, "pre": 0.15, "after": 0.5 },
+    { "drag": { "from": "[data-active=\"true\"]", "by": [150, 0] }, "dur": 0.7, "dragDur": 1.0, "after": 0.4 },
+    { "drag": { "from": "[data-active=\"true\"]", "by": [-150, 0] }, "dur": 0.3, "dragDur": 1.0, "after": 0.4 },
+    { "drag": { "from": "[data-active=\"true\"]", "by": [-154, 0] }, "dur": 0.3, "dragDur": 1.0, "after": 1.0 },
+    { "click": ".cursor-text", "dur": 0.9, "pre": 0.15, "after": 0.5 },
+    { "type": "48", "cps": 5, "after": 0.3 },
+    { "press": "Enter", "after": 1.6 },
+    { "drag": { "from": "[data-active=\"true\"]", "by": [65, 0] }, "dur": 0.9, "dragDur": 0.9, "after": 1.0 }
+  ]
+}

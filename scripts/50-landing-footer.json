@@ -1,0 +1,133 @@
+{
+  "route": "/",
+  "theme": "dark",
+  "view": [
+    1050,
+    1050
+  ],
+  "quality": "high",
+  "hover": true,
+  "hide": [
+    "header.sticky"
+  ],
+  "curve": {
+    "fraction": 0.14,
+    "max": 60,
+    "alternate": true
+  },
+  "start": [
+    1.04,
+    0.25
+  ],
+  "end": [
+    0.5,
+    1.06
+  ],
+  "endDur": 0.9,
+  "tail": 0.4,
+  "init": "(() => { const f0 = window.__freeze; window.__freeze = () => { const d = document.documentElement; window.scrollTo(0, d.scrollHeight - innerHeight); f0(); }; })();",
+  "steps": [
+    {
+      "wait": 0.5
+    },
+    {
+      "hover": "div:has(+ footer) .rounded-3xl",
+      "at": [
+        0.86,
+        0.7
+      ],
+      "dur": 0.8,
+      "hold": 0.15
+    },
+    {
+      "hover": "div:has(+ footer) .rounded-3xl",
+      "at": [
+        0.64,
+        0.18
+      ],
+      "dur": 0.9,
+      "hold": 0.15
+    },
+    {
+      "hover": "div:has(+ footer) .rounded-3xl",
+      "at": [
+        0.3,
+        0.3
+      ],
+      "dur": 0.9,
+      "hold": 0.15
+    },
+    {
+      "hover": "div:has(+ footer) .rounded-3xl",
+      "at": [
+        0.12,
+        0.75
+      ],
+      "dur": 0.9,
+      "hold": 0.5
+    },
+    {
+      "move": "footer .isolate",
+      "at": [
+        0.08,
+        0.5
+      ],
+      "dur": 1.0,
+      "hover": false
+    },
+    {
+      "hover": "footer .isolate",
+      "at": [
+        0.26,
+        0.3
+      ],
+      "dur": 0.6,
+      "hold": 0
+    },
+    {
+      "hover": "footer .isolate",
+      "at": [
+        0.4,
+        0.8
+      ],
+      "dur": 0.5,
+      "hold": 0
+    },
+    {
+      "hover": "footer .isolate",
+      "at": [
+        0.54,
+        0.3
+      ],
+      "dur": 0.5,
+      "hold": 0
+    },
+    {
+      "hover": "footer .isolate",
+      "at": [
+        0.7,
+        0.8
+      ],
+      "dur": 0.5,
+      "hold": 0
+    },
+    {
+      "hover": "footer .isolate",
+      "at": [
+        0.86,
+        0.35
+      ],
+      "dur": 0.55,
+      "hold": 0.9
+    },
+    {
+      "hover": "footer .isolate",
+      "at": [
+        0.5,
+        0.6
+      ],
+      "dur": 0.9,
+      "hold": 1.0
+    }
+  ]
+}

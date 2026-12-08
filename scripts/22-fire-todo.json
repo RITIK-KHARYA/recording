@@ -1,0 +1,88 @@
+{
+  "route": "/preview/flaming-todos?video=1&seed=7",
+  "theme": "light",
+  "quality": "high",
+  "view": [
+    520,
+    520
+  ],
+  "curve": {
+    "fraction": 0.28,
+    "max": 80,
+    "alternate": true
+  },
+  "start": [
+    0.16,
+    0.86
+  ],
+  "tail": 0.8,
+  "steps": [
+    {
+      "wait": 0.6
+    },
+    {
+      "click": "[role=checkbox][aria-label=\"Build the components\"]",
+      "dur": 1.0,
+      "pre": 0.1,
+      "after": 0.25
+    },
+    {
+      "move": "[role=checkbox][aria-label=\"Build the components\"]",
+      "at": [
+        -0.35,
+        1.3
+      ],
+      "dur": 0.6
+    },
+    {
+      "wait": 0.5
+    },
+    {
+      "click": "[role=checkbox][aria-label=\"Design the interface\"]",
+      "dur": 0.9,
+      "pre": 0.1,
+      "after": 0.25
+    },
+    {
+      "move": "[role=checkbox][aria-label=\"Design the interface\"]",
+      "at": [
+        -0.35,
+        1.3
+      ],
+      "dur": 0.6
+    },
+    {
+      "wait": 0.5
+    },
+    {
+      "type": "This is amazing",
+      "into": "input",
+      "cps": 11,
+      "dur": 0.9,
+      "after": 0.4
+    },
+    {
+      "click": "button[aria-label=\"Add to-do\"]",
+      "dur": 0.7,
+      "pre": 0.1,
+      "after": 0.6
+    },
+    {
+      "click": "[role=checkbox][aria-label=\"This is amazing\"]",
+      "dur": 0.8,
+      "pre": 0.1,
+      "after": 0.25
+    },
+    {
+      "move": "[role=checkbox][aria-label=\"This is amazing\"]",
+      "at": [
+        -0.35,
+        1.3
+      ],
+      "dur": 0.6
+    },
+    {
+      "wait": 0.9
+    }
+  ]
+}

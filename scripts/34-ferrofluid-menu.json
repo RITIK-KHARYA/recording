@@ -1,0 +1,18 @@
+{
+  "route": "/preview/ferrofluid-menu",
+  "theme": "dark",
+  "view": [460, 460],
+  "hover": true,
+  "curve": { "fraction": 0.16, "max": 50, "alternate": true },
+  "start": [0.9, 0.9],
+  "tail": 0.6,
+  "steps": [
+    { "orbit": "button[aria-label=Menu]", "radius": 95, "from": 35, "turns": 1.25, "enter": 0.9, "dur": 2.3, "after": 0.1 },
+    { "click": "button[aria-label=Menu]", "dur": 0.5, "after": 1.2 },
+    { "move": "button[aria-label=Menu]", "at": [-2.8, 4.2], "dur": 0.7 },
+    { "wait": 0.35 },
+    { "hover": "text:Projects", "at": [0.3, 0.5], "dur": 0.6, "hold": 0.5 },
+    { "hover": "text:Settings", "at": [0.7, 0.5], "dur": 0.45, "hold": 0.5 },
+    { "click": "text:Sign out", "dur": 0.45, "after": 1.4 }
+  ]
+}

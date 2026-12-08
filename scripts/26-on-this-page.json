@@ -1,0 +1,18 @@
+{
+  "route": "/preview/on-this-page?video=1",
+  "theme": "light",
+  "view": [570, 570],
+  "curve": { "fraction": 0.2, "max": 50, "alternate": true },
+  "start": [0.62, 0.9],
+  "tail": 1.2,
+  "steps": [
+    { "wait": 0.6 },
+    { "click": "a[href=\"#otp-usage\"]", "dur": 0.9, "pre": 0.1, "after": 1.5 },
+    { "click": "a[href=\"#otp-usage-2\"]", "dur": 0.7, "pre": 0.1, "after": 1.4 },
+    { "click": "a[href=\"#otp-props\"]", "dur": 0.7, "pre": 0.1, "after": 1.5 },
+    { "click": "a[href=\"#otp-props-8\"]", "dur": 0.7, "pre": 0.1, "after": 1.4 },
+    { "click": "a[href=\"#otp-recipes\"]", "dur": 0.8, "pre": 0.1, "after": 1.5 },
+    { "click": "a[href=\"#otp-changelog\"]", "dur": 0.7, "pre": 0.1, "after": 1.4 },
+    { "move": "[data-scroller]", "at": [0.2, 0.8], "dur": 0.9 }
+  ]
+}

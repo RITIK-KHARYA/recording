@@ -1,0 +1,17 @@
+{
+  "route": "/preview/murmuration-grid",
+  "theme": "light",
+  "view": [672, 672],
+  "hover": true,
+  "curve": { "fraction": 0.22, "max": 70, "alternate": true },
+  "start": [0.82, 0.88],
+  "tail": 0.8,
+  "steps": [
+    { "wait": 0.5 },
+    { "click": "[role=tablist] > [role=tab]:nth-child(2)", "dur": 0.8, "after": 1.8 },
+    { "click": "[role=tablist] > [role=tab]:nth-child(3)", "dur": 0.5, "after": 1.8 },
+    { "click": "[role=tablist] > [role=tab]:nth-child(1)", "dur": 0.55, "after": 1.8 },
+    { "click": "[role=tablist] > [role=tab]:nth-child(4)", "dur": 0.6, "after": 1.8 },
+    { "click": "[role=tablist] > [role=tab]:nth-child(1)", "dur": 0.6, "after": 1.7 }
+  ]
+}

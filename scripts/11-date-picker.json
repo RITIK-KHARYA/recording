@@ -1,0 +1,59 @@
+{
+  "route": "/preview/date-picker",
+  "theme": "light",
+  "view": [
+    440,
+    440
+  ],
+  "start": [
+    0.88,
+    0.1
+  ],
+  "end": [
+    0.88,
+    0.1
+  ],
+  "endDur": 1.5,
+  "tail": 0.6,
+  "steps": [
+    {
+      "wait": 0.8
+    },
+    {
+      "drag": {
+        "from": ".select-none > div:nth-child(1) .cursor-grab",
+        "by": [
+          0,
+          -112
+        ]
+      },
+      "dur": 1.0,
+      "dragDur": 1.4,
+      "after": 0.9
+    },
+    {
+      "drag": {
+        "from": ".select-none > div:nth-child(2) .cursor-grab",
+        "by": [
+          0,
+          168
+        ]
+      },
+      "dur": 1.0,
+      "dragDur": 1.5,
+      "after": 0.9
+    },
+    {
+      "drag": {
+        "from": ".select-none > div:nth-child(3) .cursor-grab",
+        "by": [
+          0,
+          -112
+        ]
+      },
+      "dur": 1.0,
+      "dragDur": 1.4,
+      "after": 1.1
+    }
+  ]
+}

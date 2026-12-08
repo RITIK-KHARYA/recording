@@ -1,0 +1,21 @@
+{
+  "server": {
+    "reuse": ["http://localhost:3000", "http://localhost:3100"],
+    "command": "npx next dev -p 3100",
+    "url": "http://localhost:3100",
+    "cwd": ".."
+  },
+  "theme": { "storageKey": "theme", "htmlClass": null },
+  "hide": [
+    "nextjs-portal",
+    "[data-nextjs-toast]",
+    "[data-nextjs-dev-tools-button]",
+    "a[href=\"/\"].fixed",
+    "body > button",
+    "body > div.fixed"
+  ],
+  "squircleFix": true,
+  "squircleScale": 1.8,
+  "cursor": { "scale": 1.6 },
+  "css": ""
+}

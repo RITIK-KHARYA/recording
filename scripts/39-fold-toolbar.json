@@ -1,0 +1,26 @@
+{
+  "route": "/preview/fold-toolbar",
+  "theme": "light",
+  "view": [560, 560],
+  "hover": true,
+  "curve": { "fraction": 0.18, "max": 50, "alternate": true },
+  "start": [0.62, 0.85],
+  "end": [0.6, 0.76],
+  "endDur": 0.35,
+  "tail": 0.8,
+  "steps": [
+    { "wait": 0.3 },
+    { "hover": "button[aria-label^='Shapes']", "dur": 0.55, "hold": 0.15 },
+    { "click": "button[aria-label^='Shapes']", "dur": 0.1, "after": 0 },
+    { "move": "body", "at": [0.5, 0.64], "dur": 0.3 },
+    { "wait": 0.35 },
+    { "click": "[aria-label=Triangle]", "dur": 0.4, "after": 0 },
+    { "move": "body", "at": [0.47, 0.64], "dur": 0.3 },
+    { "wait": 0.5 },
+    { "hover": "button[aria-label^='Draw']", "dur": 0.4, "hold": 0.15 },
+    { "click": "button[aria-label^='Draw']", "dur": 0.1, "after": 0 },
+    { "move": "body", "at": [0.55, 0.64], "dur": 0.3 },
+    { "wait": 0.35 },
+    { "click": "[aria-label=Highlighter]", "dur": 0.4, "after": 0 }
+  ]
+}

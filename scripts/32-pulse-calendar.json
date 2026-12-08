@@ -1,0 +1,21 @@
+{
+  "route": "/preview/pulse-calendar",
+  "theme": "light",
+  "view": [720, 720],
+  "curve": { "fraction": 0.14, "max": 40, "alternate": true },
+  "start": [0.86, 0.82],
+  "tail": 0.7,
+  "steps": [
+    { "wait": 0.4 },
+    { "click": "[aria-label=\"Previous year\"]", "dur": 0.65, "after": 0.65 },
+    { "click": "[aria-label=\"Previous year\"]", "dur": 0.25, "after": 0.75 },
+    { "click": "[aria-label=\"Next year\"]", "dur": 0.35, "after": 0.55 },
+    { "click": "[aria-label=\"Next year\"]", "dur": 0.25, "after": 1.0 },
+    { "hover": "svg.cursor-pointer", "at": [0.16, 0.3], "dur": 0.95, "hold": 0.1 },
+    { "hover": "svg.cursor-pointer", "at": [0.38, 0.62], "dur": 0.85, "hold": 0.1 },
+    { "click": "svg.cursor-pointer", "at": [0.58, 0.44], "dur": 0.75, "after": 0.8 },
+    { "click": "text:Weekends", "dur": 0.65, "after": 1.0 },
+    { "click": "text:Weekdays", "dur": 0.3, "after": 1.0 },
+    { "click": "text:All", "dur": 0.3, "after": 1.1 }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "route": "/preview/morph-chart",
+  "theme": "light",
+  "start": [
+    0.88,
+    0.089
+  ],
+  "end": [
+    0.9,
+    0.083
+  ],
+  "endDur": 1.5,
+  "tail": 0.7,
+  "steps": [
+    {
+      "wait": 0.7
+    },
+    {
+      "click": "[data-view=line]",
+      "dur": 1.2,
+      "after": 1.4
+    },
+    {
+      "click": "[data-view=pie]",
+      "dur": 1.2,
+      "after": 1.5
+    },
+    {
+      "click": "[data-view=bar]",
+      "dur": 1.2,
+      "after": 1.25
+    }
+  ]
+}

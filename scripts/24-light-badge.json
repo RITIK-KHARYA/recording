@@ -1,0 +1,22 @@
+{
+  "route": "/preview/light-badge",
+  "theme": "light",
+  "view": [300, 300],
+  "hover": true,
+  "curve": { "fraction": 0.18, "max": 40, "alternate": true },
+  "hide": ["div.fixed.top-4"],
+  "storage": { "light-badge:preset": "\"Siri\"" },
+  "start": [0.8, 0.84],
+  "tail": 2,
+  "steps": [
+    { "press": "r", "after": 0 },
+    { "wait": 2.9 },
+    { "move": "text:Accepting new projects", "at": [0.9, 0.8], "dur": 1.2 },
+    { "wait": 1.6 },
+    { "move": "text:Accepting new projects", "at": [0.02, 2.5], "dur": 1.5 },
+    { "wait": 1.6 },
+    { "move": "text:Accepting new projects", "at": [0.98, 2.5], "dur": 1.9 },
+    { "wait": 1.6 },
+    { "move": "text:Accepting new projects", "at": [1.22, 0.5], "dur": 1.2 }
+  ]
+}

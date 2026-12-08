@@ -1,0 +1,27 @@
+{
+  "route": "/preview/folder-peek?video=1&props=%7B%22maxRows%22%3A4%7D",
+  "theme": "light",
+  "view": [620, 620],
+  "pace": 0.8,
+  "curve": { "fraction": 0.2, "max": 50, "alternate": true },
+  "start": [0.8, 0.85],
+  "tail": 0.8,
+  "steps": [
+    { "wait": 0.3 },
+    { "hover": "button[aria-haspopup=dialog]", "at": [0.5, 0.45], "dur": 0.7, "hold": 0.8 },
+    { "move": "body", "at": [0.82, 0.25], "dur": 0.6 },
+    { "wait": 0.4 },
+    { "hover": "button[aria-haspopup=dialog]", "at": [0.45, 0.5], "dur": 0.6, "hold": 0.4 },
+    { "click": "button[aria-haspopup=dialog]", "at": [0.5, 0.5], "dur": 0.2, "after": 0.9 },
+    { "hover": "[role=dialog] li:nth-child(1) button", "dur": 0.5, "hold": 0.35 },
+    { "hover": "[role=dialog] li:nth-child(2) button", "dur": 0.3, "hold": 0.45 },
+    { "click": "[aria-label=Close]", "dur": 0.5, "after": 0.8 },
+    { "drag": { "from": "[draggable=true]", "to": "button[aria-haspopup=dialog]" }, "dur": 0.6, "dragDur": 0.9, "after": 0.7 },
+    { "drag": { "from": "[draggable=true]", "to": "button[aria-haspopup=dialog]" }, "dur": 0.6, "dragDur": 0.9, "after": 0.7 },
+    { "click": "button[aria-haspopup=dialog]", "at": [0.5, 0.5], "dur": 0.5, "after": 0.8 },
+    { "move": "[role=dialog] .scrollbar-soft", "at": [0.5, 0.6], "dur": 0.4 },
+    { "scroll": 200, "in": "[role=dialog] .scrollbar-soft", "dur": 1, "after": 0.4 },
+    { "scroll": -200, "in": "[role=dialog] .scrollbar-soft", "dur": 0.9, "after": 0.3 },
+    { "click": "[aria-label=Close]", "dur": 0.5, "after": 0.8 }
+  ]
+}

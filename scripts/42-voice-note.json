@@ -1,0 +1,116 @@
+{
+  "route": "/preview/voice-note?props=%7B%22width%22%3A320%7D",
+  "theme": "light",
+  "view": [
+    360,
+    360
+  ],
+  "hover": true,
+  "curve": {
+    "fraction": 0.14,
+    "max": 40,
+    "alternate": true
+  },
+  "start": [
+    0.62,
+    0.62
+  ],
+  "end": [
+    0.66,
+    0.68
+  ],
+  "endDur": 0.45,
+  "tail": 0.2,
+  "init": "(() => {\n  // Interval timers on the video clock (virtual time drifts), as in 40-context-meter.\n  const timers = new Map(); let id = 1e6, on = false;\n  const freeze = window.__freeze;\n  window.__freeze = () => { freeze(); on = true; const now = performance.now(); for (const x of timers.values()) x.next = now + x.ms; };\n  window.setInterval = (cb, ms, ...a) => { const k = id++; timers.set(k, { cb, ms, a, next: on ? performance.now() + ms : Infinity }); return k; };\n  const clear = window.clearInterval.bind(window);\n  window.clearInterval = (k) => (timers.has(k) ? timers.delete(k) : clear(k));\n  const loop = () => { if (on) { const now = performance.now(); for (const x of timers.values()) while (x.next <= now) { x.next += x.ms; x.cb(...x.a); } } requestAnimationFrame(loop); };\n  requestAnimationFrame(loop);\n  // Fake microphone: a speech-like level driven by the video clock. No real audio, so no blob is\n  // ever made and playback runs on the component's own clock fallback.\n  navigator.mediaDevices.getUserMedia = async () => new MediaStream();\n  AudioContext.prototype.createMediaStreamSource = function () { return { connect() {}, disconnect() {} }; };\n  window.MediaRecorder = class { constructor() { this.state = \"inactive\"; this.mimeType = \"audio/webm\"; } start() { this.state = \"recording\"; } pause() { this.state = \"paused\"; } resume() { this.state = \"recording\"; } stop() { this.state = \"inactive\"; } };\n  const hash = (n) => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };\n  const level = (t) => {\n    const syl = (0.5 + 0.5 * Math.sin(2 * Math.PI * 4.6 * t + 1.4 * Math.sin(2 * Math.PI * 1.1 * t))) ** 0.6;\n    const word = Math.min(1, Math.max(0, (Math.sin(2 * Math.PI * 0.7 * t + 0.6) + 0.8) * 3));\n    const amp = 0.6 + 0.4 * Math.sin(2 * Math.PI * 0.31 * t + 1.1);\n    const jit = 0.55 + 0.45 * hash(Math.floor(t / 0.06));\n    return Math.min(0.98, 0.12 + 0.86 * syl * word * amp * jit);\n  };\n  AnalyserNode.prototype.getByteTimeDomainData = function (buf) {\n    const dev = 128 * (level(performance.now() / 1000) / 1.6) ** 2;\n    for (let i = 0; i < buf.length; i++) buf[i] = Math.max(0, Math.min(255, Math.round(128 + (i % 2 ? dev : -dev))));\n  };\n})();\n",
+  "steps": [
+    {
+      "wait": 0.05
+    },
+    {
+      "click": "[aria-label=\"Record a voice note\"]",
+      "dur": 0.3,
+      "pre": 0.12,
+      "after": 0.1
+    },
+    {
+      "move": "[aria-label=\"Voice note\"]",
+      "at": [
+        0.62,
+        3.4
+      ],
+      "dur": 0.45
+    },
+    {
+      "wait": 1.5
+    },
+    {
+      "click": "[aria-label=\"Pause recording\"]",
+      "dur": 0.4,
+      "pre": 0.15,
+      "after": 0.55
+    },
+    {
+      "click": "[aria-label=\"Resume recording\"]",
+      "dur": 0.1,
+      "pre": 0.1,
+      "after": 1
+    },
+    {
+      "click": "[aria-label=\"Stop recording\"]",
+      "dur": 0.42,
+      "pre": 0.15,
+      "after": 0.9
+    },
+    {
+      "click": "[aria-label=\"Play\"]",
+      "dur": 0.42,
+      "pre": 0.15,
+      "after": 1.1
+    },
+    {
+      "hover": "[aria-label=\"Seek\"]",
+      "at": [
+        0.82,
+        0.5
+      ],
+      "dur": 0.45,
+      "hold": 0.35
+    },
+    {
+      "drag": {
+        "from": "[aria-label=\"Seek\"]",
+        "by": [
+          -70,
+          0
+        ]
+      },
+      "at": [
+        0.82,
+        0.5
+      ],
+      "dur": 0.1,
+      "dragDur": 0.6
+    },
+    {
+      "wait": 0.6
+    },
+    {
+      "click": "[aria-label=\"Send\"]",
+      "dur": 0.45,
+      "pre": 0.15,
+      "after": 1.95
+    },
+    {
+      "click": "[aria-label=\"Record a voice note\"]",
+      "dur": 0.1,
+      "pre": 0.1,
+      "after": 0.95
+    },
+    {
+      "click": "[aria-label=\"Cancel recording\"]",
+      "dur": 0.42,
+      "pre": 0.15,
+      "after": 0.6
+    }
+  ]
+}

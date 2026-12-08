@@ -1,0 +1,15 @@
+{
+  "route": "/preview/boarding-pass?video=1",
+  "view": [560, 560],
+  "hover": true,
+  "curve": { "fraction": 0.18, "max": 60, "alternate": true },
+  "start": [0.82, 0.86],
+  "tail": 1,
+  "steps": [
+    { "wait": 0.4 },
+    { "drag": { "from": "[aria-label='Tear off the stub to check in']", "by": [150, 80] }, "at": [0.5, 0.45], "dur": 0.55, "dragDur": 0.95, "after": 0.2 },
+    { "click": "text:Print another", "dur": 0.55, "pre": 0.12, "after": 1.0 },
+    { "drag": { "from": "[aria-label='Tear off the stub to check in']", "by": [64, 34] }, "at": [0.5, 0.45], "dur": 0.55, "dragDur": 0.75, "after": 1.0 },
+    { "drag": { "from": "[aria-label='Tear off the stub to check in']", "by": [150, 80] }, "at": [0.5, 0.45], "dur": 0.3, "dragDur": 0.9, "after": 1.5 }
+  ]
+}

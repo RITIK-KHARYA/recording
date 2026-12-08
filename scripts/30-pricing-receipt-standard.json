@@ -1,0 +1,39 @@
+{
+  "route": "/preview/pricing-receipt?video=1&props=%7B%22defaultBilling%22%3A%22monthly%22%2C%22defaultPlan%22%3A%22Starter%22%7D",
+  "view": [
+    742,
+    742
+  ],
+  "pace": 0.85,
+  "hover": true,
+  "curve": {
+    "fraction": 0.18,
+    "max": 60,
+    "alternate": true
+  },
+  "start": [
+    0.78,
+    0.86
+  ],
+  "tail": 0.8,
+  "steps": [
+    {
+      "wait": 0.3
+    },
+    {
+      "click": "[aria-label='Billing period'] button:nth-of-type(2)",
+      "dur": 0.6,
+      "after": 1.8
+    },
+    {
+      "click": "[aria-label=Plan] > button:nth-of-type(2)",
+      "dur": 0.75,
+      "after": 1.8
+    },
+    {
+      "click": "[aria-label=Plan] > button:nth-of-type(3)",
+      "dur": 0.55,
+      "after": 2.0
+    }
+  ]
+}

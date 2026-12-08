@@ -1,0 +1,145 @@
+{
+  "route": "/preview/scrub-timeline?video=1",
+  "view": [
+    640,
+    640
+  ],
+  "pace": 0.85,
+  "hover": true,
+  "curve": {
+    "fraction": 0.15,
+    "max": 40,
+    "alternate": true
+  },
+  "start": [
+    0.8,
+    0.84
+  ],
+  "tail": 0.6,
+  "steps": [
+    {
+      "wait": 0.4
+    },
+    {
+      "move": "[role=slider]",
+      "at": [
+        0.06,
+        0.55
+      ],
+      "dur": 0.6
+    },
+    {
+      "hover": "[role=slider]",
+      "at": [
+        0.235,
+        0.55
+      ],
+      "dur": 0.5,
+      "straight": true,
+      "hold": 0.65
+    },
+    {
+      "hover": "[role=slider]",
+      "at": [
+        0.667,
+        0.55
+      ],
+      "dur": 0.65,
+      "straight": true,
+      "hold": 0.65
+    },
+    {
+      "hover": "[role=slider]",
+      "at": [
+        0.922,
+        0.55
+      ],
+      "dur": 0.45,
+      "straight": true,
+      "hold": 0.65
+    },
+    {
+      "move": "[role=slider]",
+      "at": [
+        0.431,
+        0.55
+      ],
+      "dur": 0.55,
+      "straight": true,
+      "after": 0.15
+    },
+    {
+      "drag": {
+        "from": "[role=slider]",
+        "by": [
+          -116,
+          0
+        ]
+      },
+      "at": [
+        0.431,
+        0.55
+      ],
+      "dur": 0.1,
+      "dragDur": 0.9,
+      "after": 0.7
+    },
+    {
+      "drag": {
+        "from": "[role=slider]",
+        "by": [
+          218,
+          0
+        ]
+      },
+      "at": [
+        0.235,
+        0.55
+      ],
+      "dur": 0.25,
+      "dragDur": 1.3,
+      "after": 0.5
+    },
+    {
+      "click": "[aria-label='Next milestone this week']",
+      "dur": 0.45,
+      "after": 0.9
+    },
+    {
+      "drag": {
+        "from": "[role=slider]",
+        "by": [
+          124,
+          0
+        ]
+      },
+      "at": [
+        0.667,
+        0.55
+      ],
+      "dur": 0.5,
+      "dragDur": 1.0,
+      "after": 0.8
+    },
+    {
+      "click": "[role=slider]",
+      "at": [
+        0.08,
+        0.55
+      ],
+      "dur": 0.6,
+      "after": 1.3
+    },
+    {
+      "move": "body",
+      "at": [
+        0.8,
+        0.84
+      ],
+      "dur": 0.6
+    },
+    {
+      "wait": 0.3
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "route": "/preview/company-card?props=%7B%22material%22%3A%22obsidian%22%2C%22grain%22%3A0.7%2C%22fill%22%3A%22gradient%22%2C%22fillFrom%22%3A%22%2301000a%22%2C%22fillTo%22%3A%22%235a2ee8%22%2C%22fillAngle%22%3A125%2C%22fillGlow%22%3A0.75%2C%22fillOpacity%22%3A0.85%2C%22fillNoise%22%3A0.95%2C%22thickness%22%3A3%2C%22logoFinish%22%3A%22foil%22%2C%22foil%22%3A1%2C%22relief%22%3A1.3%2C%22overlay%22%3A%22holoGlitter%22%2C%22overlayStrength%22%3A1.65%2C%22holoSpread%22%3A1%2C%22saturation%22%3A1%2C%22hiddenLogo%22%3Atrue%2C%22glitterDensity%22%3A1.25%2C%22flakeSize%22%3A3.5%2C%22motif%22%3A%22contours%22%2C%22pattern%22%3A0.85%2C%22lineDensity%22%3A1.05%2C%22sampleLogo%22%3A%22orbit%22%2C%22company%22%3A%22Halcyon%22%2C%22tagline%22%3A%22Instruments%20for%20quiet%20work%22%2C%22name%22%3A%22Ava%20Moreno%22%2C%22role%22%3A%22Head%20of%20Design%22%2C%22website%22%3A%22halcyon.studio%22%2C%22email%22%3A%22ava%40halcyon.studio%22%2C%22phone%22%3A%22%2B1%20415%20555%200142%22%2C%22location%22%3A%22San%20Francisco%22%2C%22autoAccent%22%3Afalse%2C%22accent%22%3A%22%235a2ee8%22%2C%22lightColor%22%3A%22%23ffffff%22%2C%22tilt%22%3A8%2C%22ripple%22%3Atrue%2C%22radius%22%3A18%2C%22width%22%3A420%7D",
+  "theme": "light",
+  "view": [
+    560,
+    560
+  ],
+  "hover": true,
+  "curve": {
+    "fraction": 0.2,
+    "max": 45,
+    "alternate": true
+  },
+  "start": [
+    0.82,
+    0.9
+  ],
+  "tail": 1.2,
+  "steps": [
+    {
+      "wait": 1.6
+    },
+    {
+      "hover": "article",
+      "at": [
+        0.28,
+        0.32
+      ],
+      "dur": 1.2,
+      "hold": 0.7
+    },
+    {
+      "hover": "article",
+      "at": [
+        0.74,
+        0.3
+      ],
+      "dur": 1.3,
+      "hold": 0.5
+    },
+    {
+      "hover": "article",
+      "at": [
+        0.66,
+        0.74
+      ],
+      "dur": 1.1,
+      "hold": 0.5
+    },
+    {
+      "hover": "article",
+      "at": [
+        0.3,
+        0.68
+      ],
+      "dur": 1.1,
+      "hold": 0.6
+    },
+    {
+      "click": "article",
+      "at": [
+        0.4,
+        0.42
+      ],
+      "dur": 0.8,
+      "after": 1.3
+    },
+    {
+      "click": "article",
+      "at": [
+        0.76,
+        0.62
+      ],
+      "dur": 0.9,
+      "after": 1.4
+    },
+    {
+      "move": "article",
+      "at": [
+        0.62,
+        1.9
+      ],
+      "dur": 1.1
+    }
+  ]
+}

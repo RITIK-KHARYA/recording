@@ -1,0 +1,124 @@
+{
+  "route": "/preview/morph-tab-bar",
+  "theme": "dark",
+  "view": [
+    380,
+    380
+  ],
+  "hover": true,
+  "curve": {
+    "fraction": 0.22,
+    "max": 70,
+    "alternate": true
+  },
+  "start": [
+    0.74,
+    0.86
+  ],
+  "end": [
+    0.62,
+    1.12
+  ],
+  "tail": 0.5,
+  "steps": [
+    {
+      "wait": 0.15
+    },
+    {
+      "click": "[aria-label=\"Profile\"]",
+      "at": [
+        0.5,
+        0.9
+      ],
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "[aria-label=\"Profile\"]",
+      "at": [
+        0.2,
+        2.5
+      ],
+      "dur": 0.38
+    },
+    {
+      "wait": 0.45
+    },
+    {
+      "click": "[aria-label=\"Inbox\"]",
+      "at": [
+        0.5,
+        0.9
+      ],
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "[aria-label=\"Inbox\"]",
+      "at": [
+        0.5,
+        2.5
+      ],
+      "dur": 0.38
+    },
+    {
+      "wait": 0.5
+    },
+    {
+      "drag": {
+        "from": "[aria-label=\"Inbox\"]",
+        "by": [
+          128,
+          0
+        ]
+      },
+      "at": [
+        0.5,
+        0.9
+      ],
+      "dur": 0.45,
+      "dragDur": 0.95,
+      "after": 0.04
+    },
+    {
+      "move": "[aria-label=\"Profile\"]",
+      "at": [
+        0.5,
+        2.5
+      ],
+      "dur": 0.38
+    },
+    {
+      "wait": 0.45
+    },
+    {
+      "drag": {
+        "from": "[aria-label=\"Profile\"]",
+        "by": [
+          -256,
+          0
+        ]
+      },
+      "at": [
+        0.5,
+        0.9
+      ],
+      "dur": 0.45,
+      "dragDur": 2.5,
+      "after": 0.04
+    },
+    {
+      "move": "[aria-label=\"Home\"]",
+      "at": [
+        0.8,
+        2.5
+      ],
+      "dur": 0.38
+    },
+    {
+      "wait": 0.6
+    }
+  ]
+}

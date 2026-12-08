@@ -1,0 +1,61 @@
+{
+  "route": "/preview/light-badge?props=%7B%22stroke%22%3A0.75%2C%22radius%22%3A16%2C%22ray%22%3A0.5%2C%22inner%22%3A0.5%2C%22rayLength%22%3A13%2C%22period%22%3A3.4%2C%22hoverIntensity%22%3A0.85%2C%22hoverSpeed%22%3A0.9%2C%22followStrength%22%3A0.6%2C%22followRange%22%3A220%7D",
+  "theme": "dark",
+  "view": [300, 300],
+  "hover": true,
+  "curve": {
+    "fraction": 0.18,
+    "max": 40,
+    "alternate": true
+  },
+  "hide": [
+    "div.fixed.top-4"
+  ],
+  "storage": {
+    "light-badge:preset": "\"Siri\"",
+    "light-badge:hover": "true",
+    "light-badge:follow": "true"
+  },
+  "start": [0.8, 0.84],
+  "tail": 2,
+  "steps": [
+    {
+      "press": "r",
+      "after": 0
+    },
+    {
+      "wait": 2.9
+    },
+    {
+      "move": "text:Accepting new projects",
+      "at": [1.04, 1.1],
+      "dur": 1.1
+    },
+    {
+      "wait": 1.9
+    },
+    {
+      "move": "text:Accepting new projects",
+      "at": [-0.04, 1.1],
+      "dur": 1.9,
+      "straight": true
+    },
+    {
+      "wait": 1.1
+    },
+    {
+      "move": "text:Accepting new projects",
+      "at": [1.04, 1.1],
+      "dur": 1.9,
+      "straight": true
+    },
+    {
+      "wait": 1.1
+    },
+    {
+      "move": "text:Accepting new projects",
+      "at": [1.22, 0.5],
+      "dur": 1
+    }
+  ]
+}

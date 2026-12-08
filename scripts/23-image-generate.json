@@ -1,0 +1,13 @@
+{
+  "route": "/preview/image-generation",
+  "theme": "light",
+  "view": [700, 700],
+  "cursor": false,
+  "hover": false,
+  "hide": ["button.fixed"],
+  "tail": 0,
+  "steps": [
+    { "press": "r", "after": 0 },
+    { "wait": 7.3 }
+  ]
+}

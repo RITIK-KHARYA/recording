@@ -1,0 +1,17 @@
+{
+  "route": "/preview/type-fighter",
+  "theme": "light",
+  "view": [480, 480],
+  "curve": { "fraction": 0.34, "max": 120, "alternate": true },
+  "start": [0.12, 0.86],
+  "tail": 1,
+  "steps": [
+    { "wait": 0.8 },
+    { "type": "this is amazing", "into": "input[aria-label=Message]", "cps": 10, "dur": 1.4, "after": 1.4 },
+    { "press": "Backspace", "repeat": 15, "gap": 0.07, "after": 0.7 },
+    { "click": "text:Cursive", "dur": 1.3, "after": 1.0 },
+    { "type": "this is amazing", "into": "input[aria-label=Message]", "cps": 8, "dur": 1.3, "after": 2.4 },
+    { "click": "text:Comet", "dur": 1.2, "after": 1.3 },
+    { "click": "text:Cursive", "dur": 1.0, "after": 2.0 }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "route": "/preview/origami-grid",
+  "theme": "light",
+  "view": [
+    640,
+    640
+  ],
+  "hover": true,
+  "curve": {
+    "fraction": 0.18,
+    "max": 60,
+    "alternate": true
+  },
+  "start": [
+    0.2,
+    0.95
+  ],
+  "end": [
+    0.5,
+    1.08
+  ],
+  "tail": 0.4,
+  "steps": [
+    {
+      "wait": 0.15
+    },
+    {
+      "click": "ul > li:nth-child(1) button",
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "ul",
+      "at": [
+        0.32,
+        1.22
+      ],
+      "dur": 0.4
+    },
+    {
+      "wait": 0.45
+    },
+    {
+      "click": "button[aria-label=\"Close\"]",
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "ul",
+      "at": [
+        0.32,
+        1.22
+      ],
+      "dur": 0.35
+    },
+    {
+      "wait": 0.1
+    },
+    {
+      "click": "ul > li:nth-child(7) button",
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "ul",
+      "at": [
+        0.62,
+        1.22
+      ],
+      "dur": 0.4
+    },
+    {
+      "wait": 0.45
+    },
+    {
+      "click": "button[aria-label=\"Close\"]",
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "ul",
+      "at": [
+        0.62,
+        1.22
+      ],
+      "dur": 0.35
+    },
+    {
+      "wait": 0.1
+    },
+    {
+      "click": "ul > li:nth-child(4) button",
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "ul",
+      "at": [
+        0.8,
+        1.22
+      ],
+      "dur": 0.4
+    },
+    {
+      "wait": 0.45
+    },
+    {
+      "click": "button[aria-label=\"Close\"]",
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "ul",
+      "at": [
+        0.8,
+        1.22
+      ],
+      "dur": 0.35
+    },
+    {
+      "wait": 0.1
+    },
+    {
+      "click": "ul > li:nth-child(3) button",
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "ul",
+      "at": [
+        0.45,
+        1.22
+      ],
+      "dur": 0.4
+    },
+    {
+      "wait": 0.45
+    },
+    {
+      "click": "button[aria-label=\"Close\"]",
+      "dur": 0.55,
+      "pre": 0,
+      "after": 0.04
+    },
+    {
+      "move": "ul",
+      "at": [
+        0.45,
+        1.22
+      ],
+      "dur": 0.35
+    },
+    {
+      "wait": 0.35
+    }
+  ]
+}

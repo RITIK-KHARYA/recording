@@ -1,0 +1,75 @@
+{
+  "route": "/preview/thermal-logo",
+  "theme": "dark",
+  "quality": "high",
+  "view": [
+    440,
+    440
+  ],
+  "hover": true,
+  "curve": {
+    "fraction": 0.16,
+    "max": 40,
+    "alternate": true
+  },
+  "start": [
+    0.95,
+    0.94
+  ],
+  "end": [
+    0.95,
+    0.94
+  ],
+  "endDur": 0.8,
+  "tail": 0.5,
+  "steps": [
+    {
+      "wait": 0.3
+    },
+    {
+      "hover": "[role=img]",
+      "at": [
+        0.15,
+        0.18
+      ],
+      "dur": 0.95,
+      "hold": 0.35
+    },
+    {
+      "hover": "[role=img]",
+      "at": [
+        0.86,
+        0.16
+      ],
+      "dur": 0.85,
+      "hold": 0.3
+    },
+    {
+      "hover": "[role=img]",
+      "at": [
+        0.84,
+        0.85
+      ],
+      "dur": 0.85,
+      "hold": 0.3
+    },
+    {
+      "orbit": "[role=img]",
+      "radius": 115,
+      "from": 45,
+      "turns": 1,
+      "enter": 0.6,
+      "dur": 2.2,
+      "ccw": true
+    },
+    {
+      "hover": "[role=img]",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "dur": 0.6,
+      "hold": 0.4
+    }
+  ]
+}

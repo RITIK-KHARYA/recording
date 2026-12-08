@@ -1,0 +1,16 @@
+{
+  "route": "/preview/balloon-button?props=%7B%22label%22%3A%22Balloon%20Button%22%2C%22color%22%3A%22%23000000%22%2C%22radius%22%3A12%2C%22puff%22%3A0.75%2C%22creaseSpacing%22%3A8%2C%22creaseDepth%22%3A0.3%2C%22bounce%22%3A0.3%7D",
+  "theme": "light",
+  "view": [250, 250],
+  "curve": { "fraction": 0.22, "max": 50, "alternate": true },
+  "start": [0.78, 0.86],
+  "tail": 1.2,
+  "steps": [
+    { "wait": 0.8 },
+    { "hold": "button", "at": [0.22, 0.38], "dur": 1.0, "for": 0.32, "after": 1.1 },
+    { "hold": "button", "at": [0.8, 0.64], "dur": 0.9, "for": 0.32, "after": 1.1 },
+    { "hold": "button", "at": [0.5, 0.3], "dur": 0.8, "for": 0.32, "after": 1.1 },
+    { "hold": "button", "at": [0.06, 0.58], "dur": 0.9, "for": 0.32, "after": 1.2 },
+    { "move": "button", "at": [0.7, 1.9], "dur": 1.0 }
+  ]
+}
